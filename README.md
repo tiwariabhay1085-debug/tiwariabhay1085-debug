@@ -10,7 +10,6 @@ I enjoy building practical applications, exploring modern technologies, and turn
 - 🤖 Exploring Deep Learning, LLMs, RAG, and Agentic AI
 - 🌱 Currently learning Modern .NET and expanding my development skills
 - 🚀 Building projects that solve real-world problems
-- 📫 Reach me at: **[Email](mailto:tiwariabhay1085@gmail.com)**
 
 ---
 
