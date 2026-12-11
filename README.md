@@ -16,7 +16,7 @@ I enjoy building practical applications, exploring modern technologies, and turn
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/abhay-tiwari-561201393/">
+  <a href="https://www.linkedin.com/in/abhay-tiwari10/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:tiwariabhay1085@gmail.com">
